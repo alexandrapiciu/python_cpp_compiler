@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1768083597 source:c:\users\sarap\diana\proiect cpp\python_to_cpp\main.cpp
+	<iostream>
+	<fstream>
+	<cstring>
+

@@ -1,0 +1,56 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <map>
+#include <variant>
+using namespace std;
+
+int add() {
+int result = a + b;
+return result;
+}
+
+variant<int, string> get_value() {
+if (/*condition*/) {
+return 42;
+} else {
+return "hello";
+}
+}
+
+
+int main() {
+int x = 5;
+int y = 10;
+cout << x + y << endl;
+if (/*condition*/) {
+cout << "x is smaller" << endl;
+if (/*condition*/) {
+cout << "x is bigger" << endl;
+} else {
+cout << "equal" << endl;
+for (int i = 0; i < 5; i++) {
+cout << i << endl;
+int count = 0;
+while (/*condition*/) {
+cout << count << endl;
+count = count + 1;
+int num = 100;
+cout << num << endl;
+num = "now a string";
+cout << num << endl;
+vector numbers = {};
+printVector(numbers);
+for (auto n : numbers) {
+cout << n << endl;
+auto name = input();
+auto age = int(input());
+cout << name << endl;
+cout << age << endl;
+}
+}
+}
+}
+}
+return 0;
+}

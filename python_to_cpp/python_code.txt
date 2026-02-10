@@ -1,0 +1,95 @@
+# --- 1. Class Logic (Triggers classLogic & BLOCK_CLASS) ---
+class Calculator:
+    def add(self, a, b):
+        return a + b
+
+# --- 2. Function Logic (Triggers functionLogic, returnLogic with True/False) ---
+def check_positive(num):
+    if num > 0:
+        return True
+    else:
+        return False
+
+def get_zero():
+    return 0
+
+# --- 3. Main Code (Pass 2) ---
+
+# Variable Types (Triggers handleVariables & findType)
+x = 10
+pi = 3.14
+name = "John"
+char_val = 'c'
+is_active = True
+nothing = None
+
+# Redeclaration Logic (Triggers variable renaming x -> x_0)
+x = "Now I am a string"
+
+# List/Vector Detection (Triggers detVecType)
+numbers = [1, 2, 3, 4, 5]
+names = ["Alice", "Bob"]
+mixed = [1, "two", 3.0] 
+
+# Map Logic (Triggers map detection)
+ages = {"Alice": 25, "Bob": 30}
+
+# --- 4. Input Logic (Triggers inputLogic) ---
+user_name = input()
+user_age = int(input())
+user_height = float(input())
+is_student = bool(input())
+
+# --- 5. Conditional Logic (Triggers conditionalLogic) ---
+if user_age > 18:
+    print("Adult")
+elif user_age == 18:
+    print("Teen")
+else:
+    print("Child")
+
+# --- 6. Loop Logic (Triggers forLogic & whileLogic) ---
+
+# While Loop
+counter = 0
+while counter < 3:
+    print(counter)
+    counter = counter + 1
+
+# For Loop - Range Variants
+# 1 argument
+for i in range(5):
+    print(i)
+
+# 2 arguments
+for j in range(2, 6):
+    print(j)
+
+# 3 arguments
+for k in range(0, 10, 2):
+    print(k)
+
+# For Each Loop (Iterating over a vector)
+for n in numbers:
+    print(n)
+
+# --- 7. Function Calls (Triggers functionCallLogic & auto type) ---
+result = check_positive(10)
+# Testing boolean conversion in function args (True -> true)
+val = check_positive(True) 
+
+# --- 8. Printing Logic (Triggers printingLogic) ---
+# Basic print
+print("Hello World")
+
+# Print with commas (triggers space insertion)
+print("Val:", x)
+
+# Print special string (Triggers isalnum protection logic)
+print("Pass: 123 !@#")
+
+# Print Vector (Triggers printVector template)
+print(numbers)
+
+# Print Map (Triggers printMap template)
+print(ages)

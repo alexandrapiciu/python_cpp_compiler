@@ -1,0 +1,102 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <map>
+#include <variant>
+using namespace std;
+
+template<typename T>
+void printVector(const vector<T>& v) {
+    cout << "[";
+    for (int i = 0; i < v.size(); i++) {
+        cout << v[i];
+        if (i < v.size() - 1) cout << ", ";
+    }
+    cout << "]" << endl;
+}
+
+template<typename K, typename V>
+void printMap(const map<K, V>& m) {
+    cout << "{";
+    int i = 0;
+    for (auto const& [key, val] : m) {
+        cout << key << ": " << val;
+        if (i < m.size() - 1) cout << ", ";
+        i++;
+    }
+    cout << "}" << endl;
+}
+
+class Calculator {
+public:
+auto add(auto self, auto a, auto b) {
+return a + b;
+}
+};
+auto check_positive(auto num) {
+if (num > 0) {
+return true;
+}
+else {
+return false;
+}
+}
+auto get_zero() {
+return 0;
+}
+
+int main() {
+int x = 10;
+double pi = 3.14;
+string name = "John";
+char char_val = 'c';
+bool is_active = true;
+auto nothing = 0;
+string x_6 = "Now I am a string";
+vector<int> numbers = {1, 2, 3, 4, 5};
+vector<string> names = {"Alice", "Bob"};
+vector<string> mixed = {1, "two", 3.0};
+map ages = {"Alice": 25, "Bob": 30};
+string user_name;
+cin >> user_name;
+int user_age;
+cin >> user_age;
+double user_height;
+cin >> user_height;
+bool is_student;
+cin >> is_student;
+if (user_age > 18) {
+cout << "Adult" << endl;
+}
+else if (user_age == 18) {
+cout << "Teen" << endl;
+}
+else {
+cout << "Child" << endl;
+}
+int counter = 0;
+while (counter < 3) {
+cout << counter << endl;
+counter = counter + 1;
+}
+for (int i = 0; i < 5; i+=1) {
+cout << i << endl;
+}
+for (int j = 2; j < 6; j+=1) {
+cout << j << endl;
+}
+for (int k = 0; k < 10; k+=2) {
+cout << k << endl;
+}
+for (auto n : numbers) {
+cout << n << endl;
+}
+auto result = check_positive(10);
+auto val = check_positive(True);
+cout << "Hello World" << endl;
+cout << "Val:" << " " << x << endl;
+cout << "Pass: 123 !@#" << endl;
+printVector(numbers);
+printMap(ages);
+return 0;
+}
